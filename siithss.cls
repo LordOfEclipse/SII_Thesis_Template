@@ -438,7 +438,7 @@
 	\begin{titlepage}\begingroup\centering
 		% Logo and Institute Name
 		%\vspace*{1.5cm}
-		\includegraphics[width=5.6cm]{fig/sii_logo.png}\\[1.5em]
+		\includegraphics[width=5.6cm]{fig/sii_logo.pdf}\\[1.5em]
 		{\fontsize{26bp}{40bp}\selectfont\songti\bfseries 上海创智学院}\\[1em]
 		{\fontsize{26bp}{40bp}\selectfont\songti\bfseries 博士研究生开题报告}\\[1cm]
 		
