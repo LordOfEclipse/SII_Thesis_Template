@@ -262,7 +262,11 @@ TSWLatexianTemp*
 .#*
 .DS_Store
 __MACOSX
-fig/*
-!fig/sii_logo.png
+
+# Python caches and generated bibliography
+__pycache__/
+*.py[cod]
+/filtered.bib
+
+# PDF figure used by the thesis class
 !fig/sii_logo.pdf
-!fig/compare.png

@@ -89,10 +89,10 @@ def filter_bib_entries(bib_file_path, citation_keys, output_file_path):
 
 def main():
 	# Get the file paths
-	current_dir = os.path.dirname(os.path.abspath(__file__))
-	aux_file = os.path.join(current_dir, "main.aux")
-	bib_file = os.path.join(current_dir, "ref.bib")
-	output_file = os.path.join(current_dir, "filtered.bib")
+	project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+	aux_file = os.path.join(project_dir, "main.aux")
+	bib_file = os.path.join(project_dir, "ref.bib")
+	output_file = os.path.join(project_dir, "filtered.bib")
 	
 	# Extract citations from aux file
 	citation_keys = extract_citations_from_aux(aux_file)

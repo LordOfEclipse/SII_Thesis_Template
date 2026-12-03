@@ -1,4 +1,4 @@
-import glob
+from pathlib import Path
 
 def count(file_list):
 	# 计算每个文件列表中的中文字符数量，输出单项与总计
@@ -16,5 +16,6 @@ def count(file_list):
 
 
 if __name__ == "__main__":
-	fl = sorted(glob.glob("source/zest_cn/chap/*.tex"))
+	project_dir = Path(__file__).resolve().parents[1]
+	fl = sorted((project_dir / "chap").glob("*.tex"))
 	count(fl)
